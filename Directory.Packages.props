@@ -9,7 +9,7 @@
     <PackageVersion Include="Ardalis.Result.FluentValidation" Version="9.1.0" />
     <PackageVersion Include="AsyncAwaitBestPractices" Version="7.0.0" />
     <PackageVersion Include="Azure.Storage.Blobs" Version="12.20.0" />
-    <PackageVersion Include="ClosedXML" Version="0.104.2" />
+    <PackageVersion Include="ClosedXML" Version="0.105.0" />
     <PackageVersion Include="QuestPDF" Version="2024.12.3" />
     <PackageVersion Include="Microsoft.Extensions.Caching.Abstractions" Version="8.0.0" />
     <PackageVersion Include="EFCore.NamingConventions" Version="8.0.3" />
