@@ -4,7 +4,7 @@
     <NoWarn>NU1605</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Ardalis.Result" Version="9.1.0" />
+    <PackageVersion Include="Ardalis.Result" Version="10.1.0" />
     <PackageVersion Include="Ardalis.Result.AspNetCore" Version="9.1.0" />
     <PackageVersion Include="Ardalis.Result.FluentValidation" Version="9.1.0" />
     <PackageVersion Include="AsyncAwaitBestPractices" Version="7.0.0" />
