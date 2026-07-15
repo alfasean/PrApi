@@ -1,0 +1,21 @@
+using TaskApi.Application.Common.Behaviors;
+using Microsoft.Extensions.DependencyInjection;
+
+namespace TaskApi.Api.Configurations;
+
+public static class MediatRSetup
+{
+    public static IServiceCollection AddMediatRSetup(this IServiceCollection services)
+    {
+        services.AddMediatR((config) =>
+        {
+            config.RegisterServicesFromAssemblyContaining(typeof(Application.IAssemblyMarker));
+            config.AddOpenBehavior(typeof(LoggingPipelineBehavior<,>));
+            config.AddOpenBehavior(typeof(AuthPipelineBehavior<,>));
+            config.AddOpenBehavior(typeof(ValidationResultPipelineBehavior<,>));
+        });
+
+
+        return services;
+    }
+}

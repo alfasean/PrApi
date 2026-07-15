@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <LangVersion>12</LangVersion>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.EntityFrameworkCore"/>
+        <PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Nanoid"/>
+        <PackageReference Include="Npgsql.NodaTime"/>
+        <PackageReference Include="StronglyTypedId" PrivateAssets="all" ExcludeAssets="runtime"/>
+        <PackageReference Include="StronglyTypedId.Templates" PrivateAssets="all" ExcludeAssets="runtime"/>
+    </ItemGroup>
+
+
+</Project>
